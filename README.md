@@ -1,6 +1,6 @@
-# emi-calculator
+# EMI-calculator
 
-A loan EMI calculator by Credit Samadhan. Enter the loan amount, interest rate and tenure, and it shows the monthly EMI, the total interest and the total amount you pay back. There are presets for home, car and personal loans, and a repayment schedule by year that opens up into months.
+A loan EMI calculator built for Credit Samadhan. Enter the loan amount, interest rate and tenure, and it shows the monthly EMI, the total interest and the total amount you pay back. There are presets for home, car and personal loans, and a repayment schedule by year that opens up into months.
 
 The EMI uses the standard reducing-balance formula that Indian banks use:
 
